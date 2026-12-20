@@ -1,0 +1,6 @@
+# Dashboard theme and behaviour. Streamlit reads this when started from the project folder.
+[theme]
+primaryColor = "#2a78d6"
+
+[browser]
+gatherUsageStats = false
