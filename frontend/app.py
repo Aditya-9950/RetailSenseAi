@@ -33,7 +33,7 @@ CATEGORICAL = [BLUE, ORANGE, AQUA, YELLOW, MAGENTA, GREEN, VIOLET, RED]
 COLOR = {"actual": BLUE, "forecast": ORANGE, "arima": AQUA, "prophet": YELLOW}
 SEGMENT_COLOR = {   # fixed per segment name, so a segment keeps its colour whatever else is shown
     "Champions": BLUE, "Loyal Customers": AQUA, "Potential Loyalists": YELLOW, "Occasional Buyers": VIOLET,
-    "Low Spenders": MAGENTA, "At Risk": ORANGE, "Hibernating": RED, "Dormant": GREEN, "Lost": GRAY,
+    "Low Spenders": MAGENTA, "At Risk": ORANGE, "Lost": GRAY,
 }
 
 st.set_page_config(page_title="RetailSense AI", page_icon="📈", layout="wide")
