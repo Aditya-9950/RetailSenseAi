@@ -1,7 +1,7 @@
 """ETL for one WooCommerce order.
 
 clean_order()  : Transform - validate a raw WooCommerce order (webhook or REST API JSON).
-upsert_order() : Load      - write it into the normalised PostgreSQL tables.
+upsert_order() : Load      - write it into The normalised PostgreSQL tables.
 
 Both the live webhook and the bulk REST import use these two functions, so every
 order goes through exactly the same cleaning rules.
